@@ -1,0 +1,4 @@
+/bin/
+/deployment.json
+*.log
+__pycache__/
